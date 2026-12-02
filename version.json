@@ -1,11 +1,11 @@
 {
  "app": "course-hub",
  "update": 450,
- "v": "80ab5b53ce84a464f831",
+ "v": "66add804e67b98df2041",
  "file": "course.html",
  "title": "AMERICAN LITERATURE II",
- "at": 1796228863677,
- "base": "https://github.com/ericck112-ops/AmLitII.git/",
- "files": 72,
- "bytes": 41043898
+ "at": 1796232682118,
+ "base": "https://ericck112-ops.github.io/AmLitII-2026-27/",
+ "files": 87,
+ "bytes": 41046146
 }
